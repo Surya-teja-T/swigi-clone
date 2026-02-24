@@ -13,8 +13,6 @@ React: For building reusable components and managing the UI.
 Inspired by Swiggy.
 Thanks to the React and CSS communities for their support and resources.
 🖥️ Installation and Setup
-Clone the repository:
-git clone https://github.com/Sanskriti65/Swigi-clone.git
 Navigate to the project directory:
 cd Swigi-clone
 Install dependencies:
